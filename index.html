@@ -171,7 +171,6 @@ My current research interests include AI infrastructure, AI application, and dat
           </tr>
       -->
 
-      <!--TODO: fix of boostiso-->
       <!--TODO: computer principles of natural philosophy, or AI probability-->
 
                <tr>
@@ -326,7 +325,7 @@ My current research interests include AI infrastructure, AI application, and dat
 update projects according to new resume
 -->
 
-      <!--TODO: huawei and sribd-->
+      <!--TODO: sribd projects-->
 
       <tr>
         <td colspan="4" width="930" align="left">
@@ -335,7 +334,25 @@ update projects according to new resume
 
      <tr>
         <td width="930" align="left" valign="middle">
-            <b>Improvement of Graph Machine Learning System</b>
+            <b>LLM Infra & Graph Computing in Telecom</b>
+            <ul>
+                <li> <b>Acceleration of LLM training</b>: speedup the training of Pangu and open-source models on Ascend chips,
+achieving 2× improvement by automatic strategy search, MoE routing optimization and fine-grained parallelism; explore heterogeneous xPU training, achieving 1.69× speedup by hybrid computing (V100&A800,
+910B3&B4) after software adaptation and adaptive division</li>
+                <li> <b>Acceleration of LLM inference</b>: optimize the inference performance of open-source models on hetero-
+geneous Ascend machines, reduce the latency by 30% and enlarge the throughput by 1.5× by dynamic
+request scheduling, CPU offload and speculative decoding</li>
+                <li> <b>Acceleration of graph computing</b>: Targetting at the characteristics of Telecom area (high-
+dimension properties and complex heterogeneity), build up cutting-edge performance of graph algorithms
+by automata of graph compression, lockless bitwise parallel and tensor decomposition, achiveing >1.5×
+speedup compared to state-of-the-art TigerGraph/PyG/DGL and reducing the memory occupation by 50%</li>
+            </ul>
+        </td>
+      </tr>
+
+     <tr>
+        <td width="930" align="left" valign="middle">
+            <b>Graph Machine Learning System in Finance</b>
             <ul>
                 <li> <b>Distributed data loading of hybrid features</b>: Redesign the architecture of data loading module to support hybrid features on node/edge, optimize the parsing of feature string and yield >2× speedup. </li>
                 <li> <b>Distributed real-time sampling in data loading</b>: Create memory clip module. During data loading, if memory is not enough, a clipping will be performed on graph store. The sampling function used in clipping is defined by users. 
@@ -348,7 +365,7 @@ update projects according to new resume
         <td width="930" align="left" valign="middle">
             <b>Acceleration of Large Scale Graph Algorithms</b>
             <ul>
-                <li> <b>Survey and optimization of subgraph isomorphism on CPU</b>: survey the best solutions of subgraph isomorphism on CPU and propose four general techniques for improvement   </li> 
+                <li> <b>Revision and optimization of subgraph isomorphism on CPU</b>: revisit CPU subgraph matching algorithms and propose fixes as well as accelerative techniques </li> 
                 <li> <b>Acceleration of subgraph isomorphism on GPU</b>: novel data structure and join algorithm, >10× speedup </li>
                 <li> <b>Acceleration of other graph algorithms on GPU</b>: optimize solutions of shortest path and triangle counting, both achieve >2× speedup </li>
             </ul>
@@ -438,12 +455,14 @@ Meanwhile, accumulate experience of leading a team (>10 people), make them quali
      <tr>
         <td width="930" align="left" valign="middle">
             <ul>
-                <li><b>Huawei Gold Medal Individual, 2024</b></li>
-                <li><b>Huawei Code Hero, 2024</b></li>
+                <li><b>Huawei Gold Medal Individual, 2024</b> (Huawei’s highest honor in the individual contribution)</li>
+                <li><b>Huawei GTS Code Hero, 2024</b> (the highest honor of coding ability in Huawei GTS)</li>
                 <li><b>Huawei Gold Medal Patent, 2024</b></li>
-                <li><b>Huawei Software Leadership Award, 2023</b></li>
+                <li><b>Huawei GTS President Award - Technology Innovation and Breakthrough Award, 2024</b></li>
+                <li><b>Huawei Software Leadership Award, 2023</b> (Huawei’s highest honor in the software field)</li>
                 <li><b>Graphchallenge Graph Partition (Innovation Award), 2023</b></li>
                 <li><b>Graphchallenge Subgraph Search (Innovation Award), 2022</b></li>
+                <li><b>Huawei GTS President Award - Top Ten Individual Technological Innovations, 2022</b></li>
                 <li><b>Huawei Genius Youth Program, 2021</b></li>
                 <li><b>Presidential scholarship of Peking University, 2020</b></li>
             </ul>
